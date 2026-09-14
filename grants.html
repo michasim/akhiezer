@@ -491,6 +491,10 @@
                         autocomplete="off"
                     />
 
+                    <h3 class="form-subhead">
+                        Organization &amp; contact person <span class="label-uk">Організація та контактна особа</span>
+                    </h3>
+
                     <div class="form-group">
                         <label for="org_name"
                             ><span class="qnum">1.</span> Full name of your organization <span class="req">*</span>
@@ -503,10 +507,6 @@
                             required
                         />
                     </div>
-
-                    <h3 class="form-subhead">
-                        Contact person <span class="label-uk">Контактна особа</span>
-                    </h3>
 
                     <div class="form-row">
                         <div class="form-group">
@@ -563,6 +563,10 @@
                         />
                     </div>
 
+                    <h3 class="form-subhead">
+                        Organization details <span class="label-uk">Відомості про організацію</span>
+                    </h3>
+
                     <div class="form-group">
                         <label for="year_founded"
                             ><span class="qnum">7.</span> Year founded
@@ -607,128 +611,20 @@
                     </div>
 
                     <div class="form-group">
-                        <label
-                            ><span class="qnum">10.</span> Area(s) of assistance requested
-                            <span class="label-uk">Напрям(и) запитуваної підтримки</span></label
-                        >
-                        <div class="checkbox-group">
-                            <label class="checkbox-option"
-                                ><input
-                                    type="checkbox"
-                                    name="10. Areas of assistance requested"
-                                    value="Humanitarian relief — medical care, rehabilitation, medications or medical supplies"
-                                />
-                                Humanitarian relief — medical care, rehabilitation, medications or medical supplies / Гуманітарна допомога — медична допомога, реабілітація, ліки чи медичні засоби</label
-                            >
-                            <label class="checkbox-option"
-                                ><input
-                                    type="checkbox"
-                                    name="10. Areas of assistance requested"
-                                    value="Humanitarian relief — food, clothing, hygiene items or other basic necessities"
-                                />
-                                Humanitarian relief — food, clothing, hygiene items or other basic necessities / Гуманітарна допомога — продукти харчування, одяг, засоби гігієни чи інші предмети першої необхідності</label
-                            >
-                            <label class="checkbox-option"
-                                ><input
-                                    type="checkbox"
-                                    name="10. Areas of assistance requested"
-                                    value="Humanitarian relief — temporary shelter, housing or relocation assistance"
-                                />
-                                Humanitarian relief — temporary shelter, housing or relocation assistance / Гуманітарна допомога — тимчасовий притулок, житло чи допомога з переїздом</label
-                            >
-                            <label class="checkbox-option"
-                                ><input
-                                    type="checkbox"
-                                    name="10. Areas of assistance requested"
-                                    value="Scientific research and research programs"
-                                />
-                                Scientific research and research programs / Наукові дослідження та дослідницькі програми</label
-                            >
-                            <label class="checkbox-option"
-                                ><input
-                                    type="checkbox"
-                                    name="10. Areas of assistance requested"
-                                    value="Education, vocational training or professional retraining"
-                                />
-                                Education, vocational training or professional retraining / Освіта, професійне навчання чи перекваліфікація</label
-                            >
-                            <label class="checkbox-option"
-                                ><input
-                                    type="checkbox"
-                                    name="10. Areas of assistance requested"
-                                    value="Scholarships, educational materials or educational access programs"
-                                />
-                                Scholarships, educational materials or educational access programs / Стипендії, навчальні матеріали чи програми доступу до освіти</label
-                            >
-                            <label class="checkbox-option"
-                                ><input
-                                    type="checkbox"
-                                    name="10. Areas of assistance requested"
-                                    value="Scientific or educational exchanges, conferences, workshops or publications"
-                                />
-                                Scientific or educational exchanges, conferences, workshops or publications / Наукові чи освітні обміни, конференції, воркшопи чи публікації</label
-                            >
-                            <label class="checkbox-option"
-                                ><input
-                                    type="checkbox"
-                                    name="10. Areas of assistance requested"
-                                    value="Other"
-                                />
-                                Other charitable or educational program consistent with the Foundation's mission / Інша благодійна чи освітня програма, що відповідає місії Фонду</label
-                            >
-                        </div>
-                        <input
-                            type="text"
-                            name="10a. Other area (specify)"
-                            placeholder="Other — please specify / Інше — уточніть"
-                            style="margin-top: 0.75rem"
-                        />
-                    </div>
-
-                    <div class="form-group">
-                        <label for="amount"
-                            ><span class="qnum">11.</span> Amount requested from AHF (USD)
-                            <span class="label-uk">Сума запитуваного гранту (дол. США)</span>
-                        </label>
-                        <input
-                            type="number"
-                            id="amount"
-                            name="11. Amount requested (USD)"
-                            min="0"
-                            step="1"
-                            inputmode="numeric"
-                            placeholder="e.g. 5000"
-                        />
-                    </div>
-
-                    <div class="form-group">
-                        <label for="project"
-                            ><span class="qnum">12.</span> Project/program name
-                            <span class="label-uk">Назва проєкту/програми</span>
-                        </label>
-                        <input
-                            type="text"
-                            id="project"
-                            name="12. Project/program name"
-                            placeholder="Project or program name / Назва проєкту або програми"
-                        />
-                    </div>
-
-                    <div class="form-group">
                         <label for="has_web"
-                            ><span class="qnum">13.</span> Do you have a website or social media page?
+                            ><span class="qnum">10.</span> Do you have a website or social media page?
                             <span class="label-uk"
                                 >Наявність сайту або сторінки в соцмережах</span
                             >
                         </label>
-                        <select id="has_web" name="13. Has website or social media">
+                        <select id="has_web" name="10. Has website or social media">
                             <option value="">— Select / Оберіть —</option>
                             <option value="Yes">Yes / Так</option>
                             <option value="No">No / Ні</option>
                         </select>
                         <input
                             type="text"
-                            name="13a. Website / social links"
+                            name="10a. Website / social links"
                             placeholder="Links: website, Facebook, etc. / Посилання: сайт, Facebook тощо"
                             style="margin-top: 0.75rem"
                         />
@@ -736,12 +632,12 @@
 
                     <div class="form-group">
                         <label for="fin_records"
-                            ><span class="qnum">14.</span> Can your organization provide financial statements or other financial records upon request?
+                            ><span class="qnum">11.</span> Can your organization provide financial statements or other financial records upon request?
                             <span class="label-uk"
                                 >Чи може ваша організація надати фінансову звітність або інші фінансові документи на запит?</span
                             >
                         </label>
-                        <select id="fin_records" name="14. Can provide financial records">
+                        <select id="fin_records" name="11. Can provide financial records">
                             <option value="">— Select / Оберіть —</option>
                             <option value="Yes">Yes / Так</option>
                             <option value="No">No / Ні</option>
@@ -751,13 +647,127 @@
                         </select>
                         <input
                             type="text"
-                            name="14a. Financial records — explanation"
+                            name="11a. Financial records — explanation"
                             placeholder="If not applicable, please explain / Якщо незастосовно, поясніть"
                             style="margin-top: 0.75rem"
                         />
                     </div>
 
+                    <div class="form-group">
+                        <label for="compliance"
+                            ><span class="qnum">12.</span> Are you ready to meet all financial requirements of the U.S.
+                            IRS and OFAC? <span class="req">*</span>
+                            <span class="label-uk"
+                                >Чи готові ви виконувати всі фінансові вимоги
+                                американських установ IRS та OFAC?</span
+                            >
+                        </label>
+                        <select
+                            id="compliance"
+                            name="12. Agrees to IRS/OFAC requirements"
+                            required
+                        >
+                            <option value="">— Select / Оберіть —</option>
+                            <option value="Yes">Yes / Так</option>
+                            <option value="No">No / Ні</option>
+                        </select>
+                    </div>
 
+                    <h3 class="form-subhead">
+                        Project details <span class="label-uk">Відомості про проєкт</span>
+                    </h3>
+
+                    <div class="form-group">
+                        <label for="project"
+                            ><span class="qnum">13.</span> Project/program name
+                            <span class="label-uk">Назва проєкту/програми</span>
+                        </label>
+                        <input
+                            type="text"
+                            id="project"
+                            name="13. Project/program name"
+                            placeholder="Project or program name / Назва проєкту або програми"
+                        />
+                    </div>
+
+                    <div class="form-group">
+                        <label
+                            ><span class="qnum">14.</span> Area(s) of assistance requested
+                            <span class="label-uk">Напрям(и) запитуваної підтримки</span></label
+                        >
+                        <div class="checkbox-group">
+                            <label class="checkbox-option"
+                                ><input
+                                    type="checkbox"
+                                    name="14. Areas of assistance requested"
+                                    value="Humanitarian relief — medical care, rehabilitation, medications or medical supplies"
+                                />
+                                Humanitarian relief — medical care, rehabilitation, medications or medical supplies / Гуманітарна допомога — медична допомога, реабілітація, ліки чи медичні засоби</label
+                            >
+                            <label class="checkbox-option"
+                                ><input
+                                    type="checkbox"
+                                    name="14. Areas of assistance requested"
+                                    value="Humanitarian relief — food, clothing, hygiene items or other basic necessities"
+                                />
+                                Humanitarian relief — food, clothing, hygiene items or other basic necessities / Гуманітарна допомога — продукти харчування, одяг, засоби гігієни чи інші предмети першої необхідності</label
+                            >
+                            <label class="checkbox-option"
+                                ><input
+                                    type="checkbox"
+                                    name="14. Areas of assistance requested"
+                                    value="Humanitarian relief — temporary shelter, housing or relocation assistance"
+                                />
+                                Humanitarian relief — temporary shelter, housing or relocation assistance / Гуманітарна допомога — тимчасовий притулок, житло чи допомога з переїздом</label
+                            >
+                            <label class="checkbox-option"
+                                ><input
+                                    type="checkbox"
+                                    name="14. Areas of assistance requested"
+                                    value="Scientific research and research programs"
+                                />
+                                Scientific research and research programs / Наукові дослідження та дослідницькі програми</label
+                            >
+                            <label class="checkbox-option"
+                                ><input
+                                    type="checkbox"
+                                    name="14. Areas of assistance requested"
+                                    value="Education, vocational training or professional retraining"
+                                />
+                                Education, vocational training or professional retraining / Освіта, професійне навчання чи перекваліфікація</label
+                            >
+                            <label class="checkbox-option"
+                                ><input
+                                    type="checkbox"
+                                    name="14. Areas of assistance requested"
+                                    value="Scholarships, educational materials or educational access programs"
+                                />
+                                Scholarships, educational materials or educational access programs / Стипендії, навчальні матеріали чи програми доступу до освіти</label
+                            >
+                            <label class="checkbox-option"
+                                ><input
+                                    type="checkbox"
+                                    name="14. Areas of assistance requested"
+                                    value="Scientific or educational exchanges, conferences, workshops or publications"
+                                />
+                                Scientific or educational exchanges, conferences, workshops or publications / Наукові чи освітні обміни, конференції, воркшопи чи публікації</label
+                            >
+                            <label class="checkbox-option"
+                                ><input
+                                    type="checkbox"
+                                    name="14. Areas of assistance requested"
+                                    value="Other"
+                                />
+                                Other charitable or educational program consistent with the Foundation's mission / Інша благодійна чи освітня програма, що відповідає місії Фонду</label
+                            >
+                        </div>
+                        <input
+                            type="text"
+                            name="14a. Other area (specify)"
+                            placeholder="Other — please specify / Інше — уточніть"
+                            style="margin-top: 0.75rem"
+                        />
+                    </div>
 
                     <div class="form-group">
                         <label for="use"
@@ -770,23 +780,19 @@
                     </div>
 
                     <div class="form-group">
-                        <label for="compliance"
-                            ><span class="qnum">16.</span> Are you ready to meet all financial requirements of the U.S.
-                            IRS and OFAC? <span class="req">*</span>
-                            <span class="label-uk"
-                                >Чи готові ви виконувати всі фінансові вимоги
-                                американських установ IRS та OFAC?</span
-                            >
+                        <label for="amount"
+                            ><span class="qnum">16.</span> Amount requested from AHF (USD)
+                            <span class="label-uk">Сума запитуваного гранту (дол. США)</span>
                         </label>
-                        <select
-                            id="compliance"
-                            name="16. Agrees to IRS/OFAC requirements"
-                            required
-                        >
-                            <option value="">— Select / Оберіть —</option>
-                            <option value="Yes">Yes / Так</option>
-                            <option value="No">No / Ні</option>
-                        </select>
+                        <input
+                            type="number"
+                            id="amount"
+                            name="16. Amount requested (USD)"
+                            min="0"
+                            step="1"
+                            inputmode="numeric"
+                            placeholder="e.g. 5000"
+                        />
                     </div>
 
                     <div class="form-group">
