@@ -664,7 +664,7 @@ h3 { font-size: clamp(1.2rem, 2vw, 1.5rem); }
 }
 
 .donate-tax-info {
-    padding: 0 0 3rem;
+    padding: 3rem 0;
 }
 
 .info-banner {
@@ -708,6 +708,7 @@ h3 { font-size: clamp(1.2rem, 2vw, 1.5rem); }
 }
 
 .method-card {
+    min-width: 0;
     padding: 2.5rem 2rem;
     border-radius: 10px;
     border: 1px solid var(--color-border);
@@ -748,11 +749,75 @@ h3 { font-size: clamp(1.2rem, 2vw, 1.5rem); }
 }
 
 .paypal-button-wrapper {
-    margin: 0.5rem 0 1rem;
+    max-width: 100%;
+    margin: auto 0;
+    padding: 0.5rem 0;
 }
 
 .paypal-button-wrapper form {
-    display: inline-block;
+    width: 238px;
+    max-width: 100%;
+    margin: 0 auto;
+}
+
+.paypal-donate-btn {
+    display: block;
+    width: 100%;
+    height: 56px;
+    border: none;
+    border-radius: 28px;
+    background: #ffc439;
+    color: #111111;
+    font-family: inherit;
+    font-size: 1.4rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.paypal-donate-btn:hover {
+    background: #f2b622;
+}
+
+.paypal-donate-btn:focus-visible {
+    outline: 3px solid var(--color-navy, #1a2744);
+    outline-offset: 2px;
+}
+
+/* Card icons: the bottom strip of PayPal's own button image */
+.paypal-cards {
+    width: 100%;
+    aspect-ratio: 147 / 14;
+    margin-top: 0.9rem;
+    background: url("https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif")
+        center bottom / 100% auto no-repeat;
+}
+
+.donation-qr {
+    max-width: 100%;
+    margin-top: auto;
+    padding-top: 1.25rem;
+}
+
+.donation-qr p {
+    margin-bottom: 0;
+}
+
+.donation-qr img {
+    display: block;
+    box-sizing: border-box;
+    width: 238px;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto 0.75rem;
+    padding: 20px;
+    background: #ffffff;
+    border: 1px solid var(--color-border);
+    border-radius: 8px;
+}
+
+.donation-note {
+    margin-top: 1.25rem;
 }
 
 .check-details {
@@ -769,6 +834,14 @@ h3 { font-size: clamp(1.2rem, 2vw, 1.5rem); }
     margin-bottom: 0.75rem;
 }
 .check-details p:last-child { margin-bottom: 0; }
+
+.method-other {
+    grid-column: 1 / -1;
+}
+
+.stock-email {
+    margin-top: 1rem;
+}
 
 .donate-impact {
     padding: var(--section-padding);

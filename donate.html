@@ -8,7 +8,7 @@
     <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png" />
     <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png" />
     <link rel="apple-touch-icon" href="apple-touch-icon.png" />
-    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="styles.css?v=20261229d" />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
         <link
@@ -44,18 +44,6 @@
                 </p>
             </div>
         </header>
-
-        <section class="donate-intro">
-            <div class="container">
-                <div class="donate-lead">
-                    <p class="lead-text">
-                        Every contribution to the Akhiezer Heritage Foundation helps us
-                        support education, provide humanitarian relief, and advance
-                        scientific research. Thank you for considering a gift.
-                    </p>
-                </div>
-            </div>
-        </section>
 
         <section class="donate-tax-info">
             <div class="container">
@@ -108,12 +96,7 @@
                                 <line x1="1" y1="10" x2="23" y2="10" />
                             </svg>
                         </div>
-                        <h3>PayPal</h3>
-                        <p>
-                            Click the button below to give securely through PayPal. It is
-                            fast and supports credit card and recurrent donations.
-                            Donation receipt will be sent to your email address.
-                        </p>
+                        <h3>PayPal or Credit Card</h3>
                         <div class="paypal-button-wrapper">
                             <form
                                 action="https://www.paypal.com/donate"
@@ -125,14 +108,18 @@
                                     name="hosted_button_id"
                                     value="UBPUQDYWYLYZE"
                                 />
-                                <input
-                                    type="image"
-                                    src="https://www.paypalobjects.com/en_US/i/btn/btn_donate_LG.gif"
-                                    border="0"
-                                    name="submit"
+                                <button
+                                    type="submit"
+                                    class="paypal-donate-btn"
                                     title="PayPal - The safer, easier way to pay online!"
-                                    alt="Donate with PayPal button"
-                                />
+                                >
+                                    Donate
+                                </button>
+                                <div
+                                    class="paypal-cards"
+                                    role="img"
+                                    aria-label="Major credit and debit cards accepted"
+                                ></div>
                                 <img
                                     alt=""
                                     border="0"
@@ -142,9 +129,18 @@
                                 />
                             </form>
                         </div>
-                        <p class="method-note">
-                            Directed to <strong>donate@akhiezer.org</strong> via PayPal
-                        </p>
+                        <div class="donation-qr">
+                            <img
+                                src="images/paypal-qr.png"
+                                alt="QR code for the Akhiezer Heritage Foundation PayPal donation page"
+                                width="196"
+                                height="240"
+                            />
+                            <p>
+                                Please share your name and email if you would like a tax
+                                receipt.
+                            </p>
+                        </div>
                     </div>
                     <div class="method-card method-check">
                         <div class="method-icon">
@@ -167,17 +163,65 @@
                             </svg>
                         </div>
                         <h3>Check</h3>
-                        <p>
-                            Prefer to send a check? Please mail it to the address below.
-                        </p>
                         <div class="check-details">
                             <p>
-                                <strong>Make payable to:</strong><br />"Akhiezer Heritage
+                                <strong>Make check payable to:</strong><br />"Akhiezer Heritage
                                 Foundation"
                             </p>
                             <p>
                                 <strong>Mail to:</strong><br />38 Saddle Rock Rd<br />Stamford,
                                 CT 06902
+                            </p>
+                        </div>
+                        <p class="donation-note">
+                            Add a note if you prefer your donation to go to a specific
+                            project or cause.
+                        </p>
+                    </div>
+                    <div class="method-card method-zelle">
+                        <div class="method-icon">
+                            <svg
+                                width="40"
+                                height="40"
+                                viewBox="0 0 24 24"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="1.5"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                            >
+                                <line x1="22" y1="2" x2="11" y2="13" />
+                                <polygon points="22 2 15 22 11 13 2 9 22 2" />
+                            </svg>
+                        </div>
+                        <h3>Zelle</h3>
+                        <p>
+                            Donate directly from your bank's app.
+                        </p>
+                        <div class="check-details">
+                            <p>
+                                <strong>Zelle tag:</strong><br />
+                                akhiezer
+                            </p>
+                            <p>
+                                <strong>Recipient name:</strong><br />
+                                Akhiezer Heritage Foundation Inc.
+                            </p>
+                        </div>
+                        <p class="donation-note">
+                            Add a note if you prefer your donation to go to a specific
+                            project or cause.
+                        </p>
+                        <div class="donation-qr">
+                            <img
+                                src="images/zelle-qr.png"
+                                alt="Zelle QR code for Akhiezer Heritage Foundation Inc., Zelle tag akhiezer"
+                                width="196"
+                                height="240"
+                            />
+                            <p>
+                                Please share your name and email if you would like a tax
+                                receipt.
                             </p>
                         </div>
                     </div>
@@ -201,29 +245,18 @@
                         </div>
                         <h3>Stocks, Wire, & Other</h3>
                         <p>
-                            For donations of stock, wire transfers, or other methods,
-                            please reach out and we'll be happy to assist.
+                            AHF accepts direct donations of stock. Please contact us for
+                            transfer instructions.
+                        </p>
+                        <p>
+                            For wire transfers or other methods, please reach out and we'll
+                            be happy to assist.
                         </p>
                         <a href="mailto:contact@akhiezer.org" class="btn btn-outline"
                             >Contact Us</a
                         >
-                        <p class="method-note"><strong>contact@akhiezer.org</strong></p>
+                        <p class="method-note stock-email"><strong>contact@akhiezer.org</strong></p>
                     </div>
-                </div>
-            </div>
-        </section>
-
-        <section class="donate-impact">
-            <div class="container">
-                <div class="impact-content">
-                    <h2>Where Your Donation Goes</h2>
-                    <p>
-                        Your support directly funds educational scholarships, STEM
-                        research initiatives, humanitarian relief for displaced
-                        communities, and training programs that help people rebuild their
-                        lives. We are committed to transparency and responsible
-                        stewardship of every dollar entrusted to us.
-                    </p>
                 </div>
             </div>
         </section>
@@ -264,7 +297,7 @@
                     </div>
                 </div>
                 <div class="footer-bottom">
-                    <p>&copy; 2025 Akhiezer Heritage Foundation. All rights reserved.</p>
+                    <p>&copy; 2025&ndash;2027 Akhiezer Heritage Foundation. All rights reserved.</p>
                 </div>
             </div>
         </footer>
